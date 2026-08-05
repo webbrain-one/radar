@@ -57,6 +57,7 @@ async function initializeNewUser(userId: string) {
           mute_draft_pull_requests: true,
         },
         priority: 0,
+        compactNotifications: false,
       },
     });
     console.log(`Created default notification profile for user ${userId}`);
